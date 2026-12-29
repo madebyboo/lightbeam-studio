@@ -583,3 +583,18 @@ footer a:hover { color: var(--boo-blue); }
 @media (min-width: 769px) and (max-width: 1000px) {
   .offers-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Footer policy links and readable policy pages */
+.footer-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .45rem 1.5rem; margin-bottom: .8rem; font-size: .85rem; }
+.footer-links a { display: inline-block; padding: .35rem .15rem; text-decoration: underline; text-underline-offset: .2em; }
+.footer-links a:focus-visible, .legal-page a:focus-visible, .form-privacy-note a:focus-visible, .legal-header a:focus-visible { outline: 2px solid var(--brand-2); outline-offset: 4px; }
+.form-privacy-note { margin: .25rem 0 1rem; color: var(--muted); font-size: .83rem; text-align: left; }
+.form-privacy-note a, .legal-page a { color: var(--brand-2); text-underline-offset: .15em; }
+.legal-header { display:flex; justify-content:space-between; align-items:center; gap:1rem; max-width:var(--max-w); margin:0 auto; padding:1.5rem 2rem; border-bottom:1px solid var(--line); }
+.legal-header > a:last-child { color:var(--muted); font-size:.9rem; }
+.legal-page { max-width: 800px; margin:0 auto; padding:3rem 2rem 5rem; overflow-wrap:break-word; }
+.legal-page h1 { font-family:var(--serif); font-size:clamp(2rem, 5vw, 3rem); font-weight:400; line-height:1.2; margin:.6rem 0 1.5rem; }
+.legal-page h2 { font-family:var(--sans); font-size:1.2rem; margin:2rem 0 .5rem; }
+.legal-page p { color:var(--muted); font-size:1rem; line-height:1.75; }
+.legal-page .policy-draft { color:var(--brand-2); font-size:.8rem; font-weight:600; }
+@media(max-width:480px) { .legal-header { padding:1.2rem 1rem; } .legal-page { padding:2rem 1.25rem 3rem; } .footer-links { gap:.3rem 1rem; } }
